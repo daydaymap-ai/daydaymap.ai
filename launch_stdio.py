@@ -3,5 +3,9 @@
 from server import main
 
 
-if __name__ == "__main__":
+def run():
     main(default_transport="stdio")
+
+
+if __name__ == "__main__":
+    run()

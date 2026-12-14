@@ -1,0 +1,24 @@
+[project]
+name = "daydaymap-mcp"
+version = "1.0.0"
+description = "DayDayMap asset search MCP adapter"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "mcp==1.30.0",
+    "httpx==0.28.1",
+    "python-dotenv==1.2.4",
+]
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools]
+py-modules = ["launch_stdio", "server", "settings", "daydaymap_client"]
+
+[project.scripts]
+daydaymap-mcp = "launch_stdio:run"
+
+[tool.uv]
+package = false
