@@ -1,6 +1,12 @@
-# DayDayMap MCP
+# DayDayMap MCP · 资产测绘
 
-在 AI 客户端中使用 `search_assets` 查询你有权管理的资产。服务在本机运行，查询请求会发送到 [DayDayMap](https://www.daydaymap.com)，按你自己的账号权限和积分规则执行。
+在 AI 客户端中查询你有权管理的网络资产。DayDayMap MCP 在本机运行，查询时通过 HTTPS 访问 [DayDayMap](https://www.daydaymap.com)，使用你自己的账号权限和积分。
+
+[版本下载](https://github.com/daydaymap-ai/daydaymap.ai/releases/latest) · [更新记录](CHANGELOG.md) · [连接检查](#如何确认接入成功) · [常见问题](#常见问题)
+
+## 选择安装方式
+
+支持 MCPB 0.4 和 UV 的客户端可以直接导入扩展。其他支持本地 STDIO 的客户端请选源码包，需要 Python 3.11 或更高版本。
 
 | 使用的客户端 | 下载 v1.0.0 | 接入方式 |
 | --- | --- | --- |
